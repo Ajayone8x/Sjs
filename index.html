@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allrounder</title>
+    
+    <link rel="icon" href="https://i.ibb.co/ryGKBV3/cric-hype-favicon.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #007BFF; /* A vibrant blue */
+            --primary-hover: #0056b3;
+            --background-color: #121212; /* A deep, modern dark gray */
+            --surface-color: #1E1E1E; /* For cards and sections */
+            --text-color: #E0E0E0;
+            --text-muted-color: #A0A0A0;
+            --accent-color: #00C6A7; /* A teal accent for highlights */
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 1rem;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px; /* Optimal width for video content */
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        header {
+            width: 100%;
+            text-align: center;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--surface-color);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .video-player-wrapper {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            background-color: black;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .video-player-wrapper iframe { /* MODIFIED: Target iframe instead of video */
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .card {
+            background-color: var(--surface-color);
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            border: none;
+            font-size: 1rem;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            flex-grow: 1; /* Makes buttons share space equally */
+            max-width: 200px;
+        }
+
+        .btn i {
+            font-size: 1.2rem;
+        }
+
+        .btn-telegram {
+            background-color: #24A1DE;
+            color: white;
+        }
+        .btn-telegram:hover {
+            background-color: #1E88C0;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(36, 161, 222, 0.3);
+        }
+
+        .btn-instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: white;
+        }
+        .btn-instagram:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(220, 39, 67, 0.3);
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+        }
+
+        footer {
+            margin-top: 2rem;
+            text-align: center;
+            color: var(--text-muted-color);
+            font-size: 0.9rem;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>ALL ROUNDER</h1>
+        </header>
+
+        <main>
+            <div class="video-player-wrapper">
+                <iframe 
+                    src="https://hff-eight.vercel.app/" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="card">
+                <h2>Follow us for Updates!</h2>
+                <div class="button-group">
+                    <a href="https://t.me/+xdQNNePetGxjYjI1" target="_blank" class="btn btn-telegram">
+                        <i class="fab fa-telegram-plane"></i>
+                        <span>Telegram</span>
+                    </a>
+                    <a href="https://instagram.com/yourprofile" target="_blank" class="btn btn-instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Enjoying the Stream?</h2>
+                <div class="button-group">
+                     <button id="copyLinkBtn" class="btn btn-primary">
+                        <i class="fas fa-copy"></i>
+                        <span id="copyLinkText">click here to copy the link</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 All rounder. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // JavaScript for the "Copy Link" button (No changes needed here)
+        const copyLinkBtn = document.getElementById('copyLinkBtn');
+        const copyLinkText = document.getElementById('copyLinkText');
+
+        copyLinkBtn.addEventListener('click', () => {
+            const urlToCopy = window.location.href;
+            navigator.clipboard.writeText(urlToCopy).then(() => {
+                copyLinkText.textContent = 'Copied!';
+                copyLinkBtn.style.backgroundColor = 'var(--accent-color)';
+                setTimeout(() => {
+                    copyLinkText.textContent = 'Copy Stream Link';
+                    copyLinkBtn.style.backgroundColor = 'var(--primary-color)';
+                }, 2000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+                copyLinkText.textContent = 'Copy Failed';
+                 setTimeout(() => {
+                    copyLinkText.textContent = 'Copy Stream Link';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
